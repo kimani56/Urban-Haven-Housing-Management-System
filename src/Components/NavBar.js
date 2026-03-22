@@ -25,7 +25,7 @@ const NavBar = () => {
   return (
     <nav className="navBarComponent">
       <div>
-        <a id="QwetuLogo">Qwenu Residentials</a>
+        <a id="QwetuLogo">Urban Haven Housing Management</a>
       </div>
 
       <ul id="navLinksContainer">
